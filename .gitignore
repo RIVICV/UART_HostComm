@@ -23,11 +23,7 @@
 *.scvd
 *.dbgconf
 *.dep
-
-# Keil 用户配置
 *.uvguix.*
-*.uvprojx.user
-*.uvoptx.user
 
 # 输出目录
 Debug/
@@ -39,43 +35,24 @@ Objects/
 RTE/
 
 # ============================================
+# STM32 HAL / CMSIS 库文件（由 STM32CubeMX 生成）
+# 这些文件太大，不需要上传到 GitHub
+# ============================================
+Drivers/
+*.ioc
+
+# ============================================
 # 系统文件
 # ============================================
-
-# Windows
 Thumbs.db
 desktop.ini
 *.log
 *.tmp
-
-# macOS
 .DS_Store
-.AppleDouble
-.LSOverride
-
-# Linux
-*~
 
 # ============================================
-# IDE 配置文件
+# IDE 配置
 # ============================================
-
-# VSCode
 .vscode/
-*.code-workspace
-
-# CLion
 .idea/
-cmake-build-*/
-
-# ============================================
-# 其他
-# ============================================
-
-# 备份文件
-*.bak
-*.backup
-
-# 临时测试文件
-test_*
-*_test.c
+*.code-workspace
