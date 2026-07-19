@@ -1,0 +1,81 @@
+# ============================================
+# Keil MDK 项目文件
+# ============================================
+
+# 编译输出
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.htm
+*.lst
+*.lnp
+*.sct
+
+# Keil 工程临时文件
+*.uvgui.*
+*.uvopt
+*.uvoptx
+*.uvproj.*
+*.scvd
+*.dbgconf
+*.dep
+
+# Keil 用户配置
+*.uvguix.*
+*.uvprojx.user
+*.uvoptx.user
+
+# 输出目录
+Debug/
+Release/
+Build/
+Output/
+Listings/
+Objects/
+RTE/
+
+# ============================================
+# 系统文件
+# ============================================
+
+# Windows
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ============================================
+# IDE 配置文件
+# ============================================
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# CLion
+.idea/
+cmake-build-*/
+
+# ============================================
+# 其他
+# ============================================
+
+# 备份文件
+*.bak
+*.backup
+
+# 临时测试文件
+test_*
+*_test.c
